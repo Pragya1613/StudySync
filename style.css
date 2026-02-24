@@ -1,0 +1,127 @@
+:root {
+  --primary: #253b5d;
+  --accent: orange;
+  --bg: #bbc8c7;
+  --white: #faf9f9;
+  --danger: crimson;
+  --light: #f1f1f1;
+  --pinned: #e4e7ed;
+}
+
+body {
+  margin: 0;
+  padding: 40px 0;
+  background: var(--bg);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background: var(--white);
+  border-radius: 14px;
+  padding: 30px;
+  width: 95%;
+  max-width: 650px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+h1, h2 {
+  text-align: center;
+  color: var(--primary);
+}
+
+.timer-display {
+  font-size: 2.3rem;
+  text-align: center;
+  margin: 20px 0;
+  color: var(--primary);
+}
+
+.btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.start { background: var(--primary); color: white; }
+.pause { background: var(--accent); color: white; }
+.reset { background: #e0d3de; }
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* -------- TASK CARD -------- */
+
+.task-item {
+  background: var(--light);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: start;
+}
+
+.task-item.pinned {
+  background: var(--pinned);
+}
+
+.task-content strong {
+  font-size: 0.95rem;
+}
+
+.task-extra {
+  font-size: 0.8rem;
+  margin-top: 4px;
+  color: #555;
+}
+
+/* -------- ACTIONS -------- */
+
+.task-actions {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.task-actions button {
+  background: none;
+  padding: 4px;
+  font-size: 1rem;
+}
+
+.task-actions input[type="time"] {
+  padding: 2px;
+  font-size: 0.75rem;
+}
+
+.clear-all {
+  width: 100%;
+  background: var(--danger);
+  color: white;
+  margin-top: 15px;
+  padding: 8px;
+}
+
+/* Completed strike */
+.task-item input:checked + .task-content strong {
+  text-decoration: line-through;
+  opacity: 0.6;
+}

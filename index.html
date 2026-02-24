@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>StudySync</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>📘 StudySync</h1>
+
+    <!-- TIMER -->
+    <div class="timer-display" id="timer">00:00:00</div>
+
+    <div class="btns">
+      <button class="start" id="startBtn">Start</button>
+      <button class="pause" id="pauseBtn">Pause</button>
+      <button class="reset" id="resetBtn">Reset</button>
+    </div>
+
+    <!-- TASK SECTION -->
+    <div class="task-section">
+      <h2>📝 Today's Tasks</h2>
+
+      <input type="text" id="searchInput" placeholder="Search tasks...">
+
+      <input type="text" id="taskInput" placeholder="Add task and press Enter">
+
+      <div id="taskList"></div>
+
+      <button class="clear-all" id="clearAll">Clear All Tasks</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
